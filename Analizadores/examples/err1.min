@@ -1,0 +1,13 @@
+// Ejemplo con errores semánticos
+let x: int = 3.2;     // error: float en int
+let y: bool = 0;      // error: int en bool
+
+z = 5;                // error: variable no declarada
+
+if (x + 1) {          // error: condición no bool
+  print(x);
+}
+
+let x: int = 7;       // error: duplicada en el mismo bloque
+x = true;             // error: asignación incompatible
+x = y + 1;            // error: bool + int

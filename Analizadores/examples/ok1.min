@@ -1,0 +1,20 @@
+// Ejemplo correcto
+let x: int = 3;
+let y: float = 2.5;
+let flag: bool = true;
+
+x = x + 5 * 2;
+y = y + x; // int -> float permitido
+
+if (x > 3 && flag) {
+  print(x);
+} else {
+  print(0);
+}
+
+while (x < 20) x = x + 1;
+
+{
+  let x: float = 1.2; // sombreado en bloque
+  print(x);
+}
